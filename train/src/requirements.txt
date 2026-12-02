@@ -350,7 +350,6 @@ urllib3==2.5.0
 uvicorn==0.38.0
 uvloop==0.22.1
 validators==0.35.0
--e git+https://github.com/volcengine/verl.git@325cbc770bfe32ef022f1cd67feab1a23bba9e42#egg=verl
 vllm==0.12.0
 wandb==0.23.1
 watchfiles==1.1.1
