@@ -3,7 +3,7 @@
 
 ## Description
 
-This repository contains the official implementation of the paper **"Learning Simple Test-Time Environments for LLM Web Agents"**. 
+This repository contains the official implementation of the paper **["Learning Simple Test-Time Environments for LLM Web Agents"](https://arxiv.org/abs/2608.29305)**. 
 
 The project
 - Introduces **TTED**, a test-time learning framework for robust LLM web agents.
@@ -13,9 +13,7 @@ The project
 
 ![Overview of TTED](figure/TTED.png)
 
-This repository is the public release of the paper and is intended solely to reproduce the experimental results reported in it. For all other content, please refer to the submission version.
-
-> The preprint version is available in the `preprint` folder.
+This repository is intended solely to reproduce the experimental results reported in the paper. For all other content, please refer to the submission version.
 
 ## Setup
 
